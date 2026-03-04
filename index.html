@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chess Arena</title>
+    <link rel="stylesheet" href="styles.css?v=6" />
+</head>
+
+<body>
+    <main class="app">
+        <section class="panel">
+            <h1>kaif Chess Arena</h1>
+            <p class="subtitle">Play human vs human or challenge the computer.</p>
+
+            <div class="controls">
+                <label>
+          Mode
+          <select id="mode">
+            <option value="hvh">Human vs Human</option>
+            <option value="hvc">Human vs Computer</option>
+          </select>
+        </label>
+
+                <label id="human-color-row" class="setting-row">
+          Your Color
+          <select id="human-color">
+            <option value="w">White</option>
+            <option value="b">Black</option>
+          </select>
+        </label>
+
+                <label id="ai-depth-row" class="setting-row">
+          Computer Strength
+          <select id="ai-depth">
+            <option value="1">Easy</option>
+            <option value="2" selected>Medium</option>
+            <option value="3">Hard</option>
+          </select>
+        </label>
+            </div>
+
+            <p id="mode-help" class="mode-help"></p>
+
+            <div class="actions">
+                <button id="new-game" type="button">New Game</button>
+                <button id="undo" type="button">Undo</button>
+            </div>
+
+            <p id="status" class="status">White to move</p>
+            <p id="winner-banner" class="winner-banner" aria-live="polite"></p>
+
+            <div class="move-log-wrap">
+                <h2>Move Log</h2>
+                <pre id="move-log" class="move-log">No moves yet.</pre>
+            </div>
+        </section>
+
+        <section class="board-wrap">
+            <div id="board" class="board" aria-label="Chess board"></div>
+        </section>
+    </main>
+
+    <div id="celebration-layer" class="celebration-layer" aria-hidden="true"></div>
+
+    <script src="script.js?v=6"></script>
+</body>
+
+</html>
