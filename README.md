@@ -1,5 +1,9 @@
 # Chess Arena
 
+## Live Demo
+
+Play online: **https://kaif-chess.netlify.app/**
+
 A complete browser chess game with:
 
 - Human vs Human mode
